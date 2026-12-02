@@ -1,58 +1,24 @@
 
 [
   {
-    "name": "David Benavidez vs Michal Cieslak",
-    "sport": "Boxing",
-    "place": "Desert Diamond Arena, Glendale, USA",
-    "day": "5 December 2026",
-    "date": "2026-12-06T01:00:00Z",
-    "tv": "DAZN / Prime Video PPV (US)",
-    "url": "https://www.premierboxingchampions.com/events/schedule",
-    "watch": "https://www.dazn.com/",
-    "verified": true
-  },
-  {
     "name": "UFC: Adesanya vs Magomedov",
     "sport": "MMA",
     "place": "The Venue, Riyadh, Saudi Arabia",
-    "day": "5 December 2026",
     "date": "2026-12-05T18:00:00Z",
-    "tv": "Regional broadcaster details TBC",
-    "url": "https://www.ufc.com/events",
-    "watch": "https://www.ufc.com/events",
-    "verified": true
-  },
-  {
-    "name": "Ashleyann Lozada vs Veronica Tosi",
-    "sport": "Women's Boxing",
-    "place": "Bayamon, Puerto Rico",
-    "day": "5 December 2026",
-    "date": null,
-    "belt": "WBA Gold Super Bantamweight",
-    "tv": "Awaiting confirmation",
-    "url": "https://www.wbaboxing.com/wba-fights-schedule",
-    "verified": true
-  },
-  {
-    "name": "Erislandy Lara vs Tim Tszyu",
-    "sport": "Boxing",
-    "place": "Cbus Super Stadium, Gold Coast, Australia",
-    "day": "13 December 2026 (Australia)",
-    "date": "2026-12-13T00:30:00Z",
-    "tv": "DAZN (regional availability varies)",
-    "url": "https://www.premierboxingchampions.com/events/schedule",
-    "watch": "https://www.dazn.com/",
+    "prelims": "2026-12-05T15:00:00Z",
+    "tv": "Paramount+ (USA)",
+    "url": "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
+    "watch": "https://www.paramountplus.com/",
     "verified": true
   },
   {
     "name": "UFC 335: Oliveira vs Lopes",
     "sport": "MMA",
     "place": "T-Mobile Arena, Las Vegas, USA",
-    "day": "12 December 2026",
     "date": "2026-12-13T02:00:00Z",
-    "tv": "Paramount+ (US)",
+    "tv": "Paramount+ (USA)",
     "url": "https://www.ufc.com/events",
-    "watch": "https://www.ufc.com/events",
+    "watch": "https://www.paramountplus.com/",
     "verified": true
   }
 ]
