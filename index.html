@@ -1,344 +1,249 @@
 
-<script>
-document.title="FIGHTS2NIGHT | Worldwide Combat Sports Guide";
-document.querySelector("header").innerHTML=`
-<div class="brandlabel">GLOBAL COMBAT SPORTS GUIDE</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FIGHTS2NIGHT | Global Combat Sports Guide</title>
+<meta name="description" content="Worldwide fight schedules, local start times, official viewing links and YouTube fight videos.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090b10;color:#fff;font-family:system-ui,Arial,sans-serif}
+header{background:linear-gradient(125deg,#181c25,#090b10 65%,#391015);padding:32px 15px;text-align:center;border-bottom:3px solid #ff303c}
+h1{font-size:clamp(36px,9vw,64px);font-weight:950;font-style:italic;letter-spacing:-2px;margin:0}
+h1 span{color:#ff303c}
+.brand{font-size:10px;letter-spacing:3px;color:#ff6570;font-weight:bold}
+p{color:#b0b4be;line-height:1.5}
+main{max-width:1000px;margin:auto;padding:16px}
+button,input,select{font:inherit;color:white;background:#181c25;border:1px solid #343946;border-radius:8px;padding:12px}
+input,select{width:100%;margin-bottom:12px}
+button{cursor:pointer}
+button.active{background:#d92536;border-color:#d92536}
+.nav{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:24px}
+.nav button{font-weight:bold}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:8px 0}
+.filters button{white-space:nowrap;font-size:12px;border-radius:25px}
+.card{background:linear-gradient(135deg,#191d27,#11141b);border:1px solid #303541;border-left:3px solid #ff303c;border-radius:12px;padding:18px;margin:15px 0}
+.tag{display:inline-block;background:#35171e;color:#ff6570;font-size:11px;font-weight:bold;padding:6px 9px;border-radius:5px}
+h2{font-size:21px;margin:12px 0}
+.time{font-size:22px;font-weight:bold}
+.count{background:#090b10;color:#ff6570;padding:12px;border-radius:7px;margin:12px 0;font-weight:bold;font-size:14px}
+.note{font-size:12px;color:#a6aab4}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+a.link{display:inline-block;text-decoration:none;color:white;background:#303541;border-radius:7px;padding:12px;font-size:13px;font-weight:bold;text-align:center}
+.links a{flex:1}
+a.red{background:#d92536}
+img{width:100%;border-radius:8px}
+footer{text-align:center;color:#999;font-size:12px;padding:25px;border-top:1px solid #303541;line-height:1.8}
+[hidden]{display:none!important}
+@media(min-width:700px){
+#videoResults{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="brand">GLOBAL COMBAT SPORTS GUIDE</div>
 <h1>FIGHTS<span>2</span>NIGHT</h1>
 <p>Every fight. Every channel. Everywhere.</p>
-<div class="sportsline">BOXING • MMA • BARE KNUCKLE • KICKBOXING</div>
-`;
-document.querySelector("footer").innerHTML=`
-<strong>FIGHTS2NIGHT © 2026</strong><br>
-Your worldwide combat sports guide.<br>
-Independent platform. Not affiliated with listed promotions.
-`;
-document.querySelector("#schedule h3").textContent="Upcoming fights";
-document.querySelector("#videos h3").textContent="Free fights & livestreams";
-document.querySelector("#nav button:last-child").textContent="YouTube fights";
-document.querySelector("#search").placeholder="Search fighters, events or venues...";
-const upgrade=document.createElement("style");
-upgrade.textContent=`
-body{
-background:#090b10;
-font-family:system-ui,Arial,sans-serif;
-}
-header{
-background:linear-gradient(125deg,#181c25,#090b10 65%,#391015);
-padding:32px 18px;
-text-align:center;
-border-bottom:2px solid #ff303c;
-}
-header h1{
-font-size:clamp(36px,9vw,64px);
-font-weight:950;
-letter-spacing:-2px;
-font-style:italic;
-}
-header h1 span{color:#ff303c}
-header p{
-font-size:14px;
-color:#d0d3da;
-margin:8px 0 18px;
-}
-.brandlabel{
-font-size:10px;
-letter-spacing:3px;
-color:#ff525c;
-font-weight:800;
-margin-bottom:10px;
-}
-.sportsline{
-font-size:10px;
-letter-spacing:1px;
-color:#a6aab4;
-}
-main{max-width:1000px}
-.nav{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:8px;
-margin-bottom:24px;
-}
-.nav button{
-font-weight:800;
-padding:15px 8px;
-}
-.filters{
-flex-wrap:nowrap;
-overflow-x:auto;
-padding-bottom:8px;
-}
-.filters button{
-white-space:nowrap;
-font-size:12px;
-padding:10px 14px;
-border-radius:30px;
-}
-input,select{
-background:#151923;
-border:1px solid #303541;
-padding:14px;
-}
-label{
-display:block;
-font-size:12px;
-color:#a6aab4;
-margin-bottom:8px;
-}
-.card{
-background:linear-gradient(135deg,#191d27,#11141b);
-border:1px solid #303541;
-border-left:3px solid #ff303c;
-border-radius:12px;
-padding:20px;
-margin:15px 0;
-}
-.card h2{
-font-size:22px;
-font-weight:800;
-}
-.tag{
-display:inline-block;
-background:#35171e;
-padding:6px 9px;
-border-radius:5px;
-color:#ff6570;
-}
-.time{
-font-size:22px;
-color:#fff;
-}
-.count{
-background:#101218;
-padding:12px;
-border-radius:7px;
-color:#ff6570;
-}
-.links a{
-flex:1;
-text-align:center;
-font-weight:700;
-}
-a.red,button.active{
-background:#e82938;
-border-color:#e82938;
-}
-footer{
-border-top:1px solid #252a34;
-line-height:1.8;
-}
-`;
-document.head.appendChild(upgrade);
-</script>
-
-<p>Every fight. Everywhere. Your time.</p>
+<div class="note">BOXING • MMA • BARE KNUCKLE • KICKBOXING</div>
 </header>
 <main>
-<div class="nav" id="nav"></div>
+<nav class="nav">
+<button id="scheduleBtn" class="active">Fight schedule</button>
+<button id="videoBtn">YouTube fights</button>
+</nav>
 <section id="schedule">
-<label for="zone">Your time zone</label>
+<label for="zone" class="note">YOUR TIME ZONE</label>
 <select id="zone"></select>
-<input id="search" placeholder="Search events, fighters or locations">
+<input id="search" placeholder="Search fighters, events or venues">
 <div class="filters" id="filters"></div>
-<h3>Fight schedule</h3>
-<p class="note">Early preview · Schedules may change. Check official sources.</p>
+<h2>Upcoming fights</h2>
+<p class="note">Early preview. Listings and start times may change. Check official sources.</p>
 <div id="events"></div>
 </section>
 <section id="videos" hidden>
-<h3>YouTube fight finder</h3>
-<p>Find livestreams, free fights, highlights and replays. Availability varies by country.</p>
+<h2>Free fights &amp; livestreams</h2>
+<p>Discover videos from combat sports promotions.</p>
+<p class="note" id="updated">Loading automatic video feed...</p>
+<div class="filters" id="videoFilters"></div>
+<div id="videoResults"></div>
+<h2>Find more promotions</h2>
 <div id="channels"></div>
 </section>
 </main>
-<footer>WHEN'S THE FIGHT? © 2026<br>Independent combat sports calendar.<br>Not affiliated with listed promotions.</footer>
+<footer>
+<strong>FIGHTS2NIGHT © 2026</strong><br>
+Independent worldwide combat sports guide.<br>
+Not affiliated with listed promotions.
+</footer>
 <script>
 const events=[
-{name:"ONE Samurai 6",sport:"Mixed Combat",place:"Yokohama Buntai, Japan",date:"2026-12-02T08:30:00Z",day:"2 December 2026",url:"https://www.onefc.com/events/",watch:"https://watch.onefc.com/"},
-{name:"ONE Friday Fights 181",sport:"Mixed Combat",place:"Lumpinee Stadium, Thailand",date:"2026-12-04T11:30:00Z",day:"4 December 2026",url:"https://www.onefc.com/events/one-friday-fights-181/",watch:"https://watch.onefc.com/"},
-{name:"BKFC: Pague vs Richman",sport:"Bare Knuckle",place:"Hershey, Pennsylvania, USA",date:null,day:"4 December 2026 (venue date)",url:"https://www.bkfc.com/events/bkfc-fight-night-hershey"},
-{name:"ONE Friday Fights 182",sport:"Mixed Combat",place:"Lumpinee Stadium, Thailand",date:"2026-12-11T11:30:00Z",day:"11 December 2026",url:"https://www.onefc.com/events/one-friday-fights-182/",watch:"https://watch.onefc.com/"},
-{name:"BKFC 97: Henry vs Collard",sport:"Bare Knuckle",place:"Hollywood, Florida, USA",date:null,day:"11 December 2026 (venue date)",url:"https://www.bkfc.com/events/bkfc-hollywood-3"},
-{name:"ONE Friday Fights 183",sport:"Mixed Combat",place:"Lumpinee Stadium, Thailand",date:"2026-12-18T11:30:00Z",day:"18 December 2026",url:"https://www.onefc.com/events/one-friday-fights-183/",watch:"https://watch.onefc.com/"},
-{name:"ONE Fight Night 50",sport:"Mixed Combat",place:"Lumpinee Stadium, Thailand",date:"2026-12-19T02:00:00Z",day:"19 December 2026",url:"https://www.onefc.com/events/onefightnight50/"}
+{name:"ONE Samurai 6",sport:"Mixed Combat",place:"Yokohama Buntai, Japan",date:"2026-12-02T08:30:00Z",url:"https://www.onefc.com/events/",watch:"https://watch.onefc.com/"},
+{name:"ONE Friday Fights 181",sport:"Mixed Combat",place:"Lumpinee Stadium, Thailand",date:"2026-12-04T11:30:00Z",url:"https://www.onefc.com/events/one-friday-fights-181/",watch:"https://watch.onefc.com/"},
+{name:"BKFC: Pague vs Richman",sport:"Bare Knuckle",place:"Hershey, Pennsylvania, USA",day:"4 December 2026",url:"https://www.bkfc.com/events/bkfc-fight-night-hershey"},
+{name:"ONE Friday Fights 182",sport:"Mixed Combat",place:"Lumpinee Stadium, Thailand",date:"2026-12-11T11:30:00Z",url:"https://www.onefc.com/events/one-friday-fights-182/",watch:"https://watch.onefc.com/"},
+{name:"BKFC 97: Henry vs Collard",sport:"Bare Knuckle",place:"Hollywood, Florida, USA",day:"11 December 2026",url:"https://www.bkfc.com/events/bkfc-hollywood-3"},
+{name:"ONE Friday Fights 183",sport:"Mixed Combat",place:"Lumpinee Stadium, Thailand",date:"2026-12-18T11:30:00Z",url:"https://www.onefc.com/events/one-friday-fights-183/",watch:"https://watch.onefc.com/"},
+{name:"ONE Fight Night 50",sport:"Mixed Combat",place:"Lumpinee Stadium, Thailand",date:"2026-12-19T02:00:00Z",url:"https://www.onefc.com/events/onefightnight50/"}
 ];
-const channels=["Gorilla Promotions","Unhinged Boxing","Misfits Boxing","ONE Championship","BKFC","Top Dog FC","Gamebred Bareknuckle","Matchroom Boxing","Queensberry Promotions","UFC","PFL","GLORY Kickboxing"];
-const zone=document.getElementById("zone");
+
+const $=id=>document.getElementById(id);
+const zone=$("zone");
 const local=Intl.DateTimeFormat().resolvedOptions().timeZone;
 const zones=Intl.supportedValuesOf?Intl.supportedValuesOf("timeZone"):["Europe/London","America/New_York","America/Los_Angeles","Asia/Tokyo","Australia/Sydney","Asia/Dubai"];
+
 [...new Set([local,...zones])].forEach(z=>{
-let o=document.createElement("option");
-o.value=z;o.textContent=z.replace(/_/g," ");
+const o=document.createElement("option");
+o.value=z;
+o.textContent=z.replace(/_/g," ");
 zone.appendChild(o);
 });
 zone.value=local;
+
 let selected="All";
-["All","Boxing","MMA","Bare Knuckle","Misfits","Kickboxing","Muay Thai","Mixed Combat"].forEach(s=>{
-let b=document.createElement("button");
-b.textContent=s;
-if(s==="All")b.classList.add("active");
-b.onclick=()=>{
-selected=s;
-document.querySelectorAll("#filters button").forEach(x=>x.classList.remove("active"));
-b.classList.add("active");render();
-};
-document.getElementById("filters").appendChild(b);
-});
-["Fight schedule","YouTube fights"].forEach((s,i)=>{
-let b=document.createElement("button");
-b.textContent=s;
+
+function makeFilters(id,items,callback){
+items.forEach((item,i)=>{
+const b=document.createElement("button");
+b.textContent=item;
 if(i===0)b.classList.add("active");
 b.onclick=()=>{
-document.getElementById("schedule").hidden=i!==0;
-document.getElementById("videos").hidden=i!==1;
-document.querySelectorAll("#nav button").forEach(x=>x.classList.remove("active"));
+$(id).querySelectorAll("button").forEach(x=>x.classList.remove("active"));
 b.classList.add("active");
+callback(item);
 };
-document.getElementById("nav").appendChild(b);
+$(id).appendChild(b);
 });
+}
+
+makeFilters("filters",["All","Boxing","Women's Boxing","MMA","Bare Knuckle","Misfits","Kickboxing","Muay Thai","Mixed Combat"],s=>{
+selected=s;
+render();
+});
+
 function countdown(date){
 if(!date)return "Start time awaiting verification";
-let t=new Date(date)-Date.now();
+const t=new Date(date)-Date.now();
 if(t<=0)return "Scheduled start has passed";
-let d=Math.floor(t/86400000);
-let h=Math.floor(t/3600000)%24;
-let m=Math.floor(t/60000)%60;
-return "Starts in "+d+"d "+h+"h "+m+"m";
+return "Starts in "+Math.floor(t/86400000)+"d "+Math.floor(t/3600000)%24+"h "+Math.floor(t/60000)%60+"m";
 }
+
 function render(){
-let q=document.getElementById("search").value.toLowerCase();
-let results=events.filter(e=>(selected==="All"||selected===e.sport||(e.sport==="Mixed Combat"&&["MMA","Muay Thai","Kickboxing"].includes(selected)))&&(e.name+" "+e.place+" "+e.sport).toLowerCase().includes(q));
-document.getElementById("events").innerHTML=results.map(e=>{
-let time=e.date?new Date(e.date).toLocaleString("en-GB",{timeZone:zone.value,weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):e.day;
+const q=$("search").value.toLowerCase();
+const results=events.filter(e=>
+(selected==="All"||selected===e.sport||
+(e.sport==="Mixed Combat"&&["MMA","Kickboxing","Muay Thai"].includes(selected)))
+&&(e.name+" "+e.place+" "+e.sport).toLowerCase().includes(q));
+
+$("events").innerHTML=results.map(e=>{
+const time=e.date?new Date(e.date).toLocaleString("en-GB",{timeZone:zone.value,weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):e.day;
 return `<article class="card">
 <div class="tag">${e.sport.toUpperCase()}</div>
 <h2>${e.name}</h2>
-<p>${e.place}</p>
+<p>📍 ${e.place}</p>
 <div class="time">${time}</div>
 <div class="count">${countdown(e.date)}</div>
-<div class="note">${e.date?"Event start · Your selected time zone":"Local date · Exact time unverified"}<br>Main-event walkout: TBC</div>
+<div class="note">${e.date?"Event start · Selected time zone":"Venue date · Exact time unverified"}<br>Main-event walkout: TBC<br>TV channel: Awaiting confirmation</div>
 <div class="links">
-<a class="link" href="${e.url}" target="_blank" rel="noopener">Official event / Tickets</a>
-<a class="link red" href="${e.watch||e.url}" target="_blank" rel="noopener">Viewing information</a>
+<a class="link" href="${e.url}" target="_blank" rel="noopener">Event / Tickets</a>
+<a class="link red" href="${e.watch||e.url}" target="_blank" rel="noopener">Viewing info</a>
 </div></article>`;
 }).join("")||"<p>No matching events added yet.</p>";
 }
-document.getElementById("channels").innerHTML=channels.map(c=>`<article class="card">
-<div class="tag">YOUTUBE DISCOVERY</div>
-<h2>${c}</h2>
-<p class="note">Look for authorised promotion uploads and livestreams.</p>
-<div class="links">
-<a class="link red" href="https://www.youtube.com/results?search_query=${encodeURIComponent(c+" official fights")}" target="_blank" rel="noopener">Find fights on YouTube</a>
-<a class="link" href="https://www.youtube.com/results?search_query=${encodeURIComponent(c+" live")}" target="_blank" rel="noopener">Find live streams</a>
-</div></article>`).join("");
+
 zone.onchange=render;
-document.getElementById("search").oninput=render;
+$("search").oninput=render;
 render();
 setInterval(render,60000);
+
+let loaded=false;
+
+$("scheduleBtn").onclick=()=>{
+$("schedule").hidden=false;
+$("videos").hidden=true;
+$("scheduleBtn").classList.add("active");
+$("videoBtn").classList.remove("active");
+};
+
+$("videoBtn").onclick=()=>{
+$("schedule").hidden=true;
+$("videos").hidden=false;
+$("videoBtn").classList.add("active");
+$("scheduleBtn").classList.remove("active");
+if(!loaded)loadVideos();
+};
+
+async function loadVideos(){
+try{
+const response=await fetch("https://raw.githubusercontent.com/wheresthefight/whensthefight/main/youtube.json",{cache:"no-store"});
+if(!response.ok)throw new Error("Unavailable");
+const data=await response.json();
+if(!Array.isArray(data.videos))throw new Error("Invalid feed");
+$("updated").textContent="Feed updated: "+new Date(data.updated).toLocaleString()+" · Live status may be delayed.";
+
+function show(mode){
+$("videoResults").replaceChildren();
+const list=data.videos.filter(v=>mode==="All"||
+(mode==="Live"&&v.status==="live")||
+(mode==="Upcoming"&&v.status==="upcoming")||
+(mode==="Latest"&&v.status==="none"));
+
+const rank={live:0,upcoming:1,none:2};
+list.sort((a,b)=>(rank[a.status]??3)-(rank[b.status]??3)||new Date(b.published)-new Date(a.published));
+
+if(!list.length)$("videoResults").textContent="No matching videos currently.";
+
+list.forEach(v=>{
+if(!/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]+$/.test(v.url))return;
+const card=document.createElement("article");
+card.className="card";
+if(/^https:\/\/i\.ytimg\.com\//.test(v.thumbnail)){
+const img=document.createElement("img");
+img.src=v.thumbnail;
+img.loading="lazy";
+img.alt="";
+card.appendChild(img);
+}
+const tag=document.createElement("div");
+tag.className="tag";
+tag.textContent=v.status==="live"?"REPORTED LIVE":v.status==="upcoming"?"UPCOMING STREAM":"YOUTUBE VIDEO";
+card.appendChild(tag);
+const title=document.createElement("h2");
+title.textContent=v.title;
+card.appendChild(title);
+const channel=document.createElement("p");
+channel.textContent=v.channel;
+card.appendChild(channel);
+const a=document.createElement("a");
+a.className="link red";
+a.href=v.url;
+a.target="_blank";
+a.rel="noopener noreferrer";
+a.textContent="Watch on YouTube";
+card.appendChild(a);
+$("videoResults").appendChild(card);
+});
+}
+
+$("videoFilters").replaceChildren();
+makeFilters("videoFilters",["All","Live","Upcoming","Latest"],show);
+show("All");
+loaded=true;
+}catch(e){
+$("updated").textContent="Video feed temporarily unavailable. Try again or use the channel finder below.";
+}
+}
+
+const channels=["Gorilla Promotions","Unhinged Boxing","Misfits Boxing","ONE Championship","BKFC","Top Dog FC","Gamebred Bareknuckle","Matchroom Boxing","Queensberry Promotions","UFC","PFL","GLORY Kickboxing"];
+
+$("channels").innerHTML=channels.map(c=>`<article class="card">
+<div class="tag">CHANNEL DISCOVERY</div>
+<h2>${c}</h2>
+<div class="links">
+<a class="link red" href="https://www.youtube.com/results?search_query=${encodeURIComponent(c+" official fights")}" target="_blank" rel="noopener">Find videos</a>
+<a class="link" href="https://www.youtube.com/results?search_query=${encodeURIComponent(c+" live")}" target="_blank" rel="noopener">Find streams</a>
+</div></article>`).join("");
 </script>
 </body>
 </html>
-
-name: YouTube Fight Updates
-
-on:
-  workflow_dispatch:
-  schedule:
-    - cron: '17 */6 * * *'
-  push:
-    paths:
-      - '.github/workflows/youtube.yml'
-
-permissions:
-  contents: write
-
-jobs:
-  update:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: Fetch YouTube fights
-        env:
-          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-        run: |
-          python - <<'PY'
-          import os, json, urllib.request, urllib.parse
-          from datetime import datetime, timezone
-
-          key = os.environ["YOUTUBE_API_KEY"]
-          if not key:
-              raise RuntimeError("YouTube API key missing")
-
-          channels = [
-              "@ONEChampionship",
-              "@UFC",
-              "@MatchroomBoxing",
-              "@QueensberryPromotions",
-              "@BKFC",
-              "@PFLMMA",
-              "@GLORYkickboxing",
-              "@MisfitsBoxing"
-          ]
-
-          def api(endpoint, params):
-              params["key"] = key
-              url = "https://www.googleapis.com/youtube/v3/" + endpoint
-              try:
-                  with urllib.request.urlopen(url + "?" + urllib.parse.urlencode(params), timeout=30) as response:
-                      return json.load(response)
-              except urllib.error.HTTPError as error:
-                  raise RuntimeError(f"YouTube API error: {error.code}") from None
-
-          videos = {}
-
-          for handle in channels:
-              channel = api("channels", {
-                  "part": "snippet",
-                  "forHandle": handle
-              }).get("items", [])
-
-              if not channel:
-                  continue
-
-              channel_id = channel[0]["id"]
-
-              for mode in ["recent", "live", "upcoming"]:
-                  params = {
-                      "part": "snippet",
-                      "channelId": channel_id,
-                      "type": "video",
-                      "order": "date",
-                      "maxResults": 5
-                  }
-
-                  if mode != "recent":
-                      params["eventType"] = mode
-
-                  for item in api("search", params).get("items", []):
-                      s = item["snippet"]
-                      vid = item["id"]["videoId"]
-                      videos[vid] = {
-                          "title": s["title"],
-                          "channel": s["channelTitle"],
-                          "published": s["publishedAt"],
-                          "status": s["liveBroadcastContent"],
-                          "thumbnail": s["thumbnails"]["medium"]["url"],
-                          "url": "https://www.youtube.com/watch?v=" + vid
-                      }
-
-          with open("youtube.json", "w") as f:
-              json.dump({
-                  "updated": datetime.now(timezone.utc).isoformat(),
-                  "videos": list(videos.values())
-              }, f, indent=2)
-
-          print("Videos collected:", len(videos))
-          PY
-
-      - name: Save updates
-        run: |
-          git config user.name "FIGHTS2NIGHT Bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add youtube.json
-          git diff --cached --quiet || git commit -m "Update YouTube fight listings"
-          git push
