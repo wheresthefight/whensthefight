@@ -1,0 +1,92 @@
+
+[
+  {
+    "name": "Adam Azim vs Gabriel Valenzuela",
+    "sport": "Boxing",
+    "place": "London, UK",
+    "day": "4 December 2026",
+    "date": null,
+    "tv": "DAZN (UK)",
+    "watch": "https://www.dazn.com/",
+    "source": "https://www.boxingscene.com/schedule"
+  },
+  {
+    "name": "Francesca Hennessy vs Johanna Wonyou",
+    "sport": "Women's Boxing",
+    "place": "London, UK",
+    "day": "4 December 2026",
+    "date": null,
+    "tv": "DAZN (UK, event broadcaster)",
+    "watch": "https://www.dazn.com/",
+    "source": "https://www.boxingscene.com/schedule"
+  },
+  {
+    "name": "David Benavidez vs Michal Cieslak",
+    "sport": "Boxing",
+    "place": "Desert Diamond Arena, USA",
+    "day": "5 December 2026",
+    "date": "2026-12-06T01:00:00Z",
+    "tv": "DAZN / Prime Video PPV (US)",
+    "watch": "https://www.dazn.com/",
+    "url": "https://www.premierboxingchampions.com/events/schedule",
+    "source": "https://www.premierboxingchampions.com/events/schedule"
+  },
+  {
+    "name": "UFC: Adesanya vs Magomedov",
+    "sport": "MMA",
+    "place": "Riyadh, Saudi Arabia",
+    "day": "5 December 2026",
+    "date": null,
+    "tv": "Country-specific details TBC",
+    "url": "https://www.ufc.com/events",
+    "source": "https://fighterstatus.com/events/"
+  },
+  {
+    "name": "Tyson Fury vs Anthony Joshua",
+    "sport": "Boxing",
+    "place": "Cardiff, Wales",
+    "day": "11 December 2026",
+    "date": null,
+    "tv": "Netflix (UK)",
+    "watch": "https://www.netflix.com/",
+    "source": "https://www.boxingscene.com/schedule"
+  },
+  {
+    "name": "Dmitry Bivol vs Callum Smith",
+    "sport": "Boxing",
+    "place": "Yekaterinburg, Russia",
+    "day": "12 December 2026",
+    "date": null,
+    "tv": "DAZN (UK)",
+    "watch": "https://www.dazn.com/",
+    "source": "https://www.boxingscene.com/schedule"
+  },
+  {
+    "name": "UFC 335: Oliveira vs Lopes",
+    "sport": "MMA",
+    "place": "Las Vegas, USA",
+    "day": "12 December 2026",
+    "date": null,
+    "tv": "Country-specific details TBC",
+    "url": "https://www.ufc.com/events",
+    "source": "https://fighterstatus.com/events/"
+  },
+  {
+    "name": "Anthony Cacace vs Nick Ball",
+    "sport": "Boxing",
+    "place": "Belfast, UK",
+    "day": "19 December 2026",
+    "date": null,
+    "tv": "DAZN (UK)",
+    "watch": "https://www.dazn.com/"
+  },
+  {
+    "name": "Devin Haney vs Liam Paro",
+    "sport": "Boxing",
+    "place": "San Francisco, USA",
+    "day": "19 December 2026",
+    "date": null,
+    "tv": "DAZN (UK)",
+    "watch": "https://www.dazn.com/"
+  }
+]
