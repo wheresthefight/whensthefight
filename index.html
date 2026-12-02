@@ -4,27 +4,31 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>When's The Fight?</title>
+<title>When's The Fight? | Global Fight Schedule</title>
+<meta name="description" content="Worldwide combat sports schedules, local fight times, tickets and official viewing information.">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#101114;color:white;font-family:Arial,sans-serif}
-header{padding:28px 20px;background:#18191d;border-bottom:3px solid #ff3838}
-h1{margin:0;font-size:32px;letter-spacing:-1px}
-h1 span{color:#ff3838}
+body{margin:0;background:#0e0f12;color:#fff;font-family:Arial,sans-serif}
+header{background:#18191e;padding:25px 20px;border-bottom:3px solid #ff343e}
+h1{font-size:32px;letter-spacing:-1px;margin:0}
+h1 span{color:#ff343e}
 p{color:#aaa;line-height:1.5}
-main{max-width:850px;margin:auto;padding:18px}
-select,input,button{padding:12px;border:1px solid #444;border-radius:8px;background:#24252a;color:white;font-size:15px}
-select,input{width:100%;margin-bottom:12px}
-.filters{display:flex;gap:8px;flex-wrap:wrap}
+main{max-width:850px;margin:auto;padding:16px}
+input,select,button{background:#24252b;border:1px solid #414247;border-radius:8px;color:white;padding:12px;font-size:15px}
+input,select{width:100%;margin-bottom:10px}
+.filters,.nav{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}
 button{cursor:pointer}
-button.active{background:#e52b32;border-color:#e52b32}
-.event{background:#1c1d22;border:1px solid #333;border-radius:12px;padding:20px;margin:14px 0}
-.tag{color:#ff5656;font-size:12px;font-weight:bold;letter-spacing:1px}
-h2{font-size:21px;margin:10px 0}
-.time{font-size:18px;font-weight:bold;margin:15px 0}
-.note{font-size:12px;color:#aaa}
-.notice{background:#28292e;padding:12px;border-radius:8px;font-size:13px;color:#ccc}
-footer{text-align:center;padding:25px;color:#999;font-size:12px}
+button.active{background:#e52c36;border-color:#e52c36}
+.card{background:#1a1b20;border:1px solid #33343a;border-radius:12px;padding:18px;margin:12px 0}
+.tag{font-size:11px;color:#ff646a;font-weight:bold;letter-spacing:1px}
+h2{font-size:21px;margin:12px 0}
+.time{font-size:19px;font-weight:bold}
+.count{color:#ff646a;font-size:14px;font-weight:bold;margin:10px 0}
+.note{color:#aaa;font-size:12px}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+a.link{display:inline-block;text-decoration:none;color:white;background:#303139;border-radius:7px;padding:11px;font-size:13px}
+a.red{background:#d92530}
+footer{padding:25px;text-align:center;font-size:12px;color:#999}
 </style>
 </head>
 <body>
@@ -33,58 +37,106 @@ footer{text-align:center;padding:25px;color:#999;font-size:12px}
 <p>Every fight. Everywhere. Your time.</p>
 </header>
 <main>
-<div class="notice">Preview edition — demonstration events only.</div>
-<h3>Your time zone</h3>
+<div class="nav" id="nav"></div>
+<section id="schedule">
+<label for="zone">Your time zone</label>
 <select id="zone"></select>
-<input id="search" placeholder="Search fighters, promotions or locations">
+<input id="search" placeholder="Search events, fighters or locations">
 <div class="filters" id="filters"></div>
-<h3>Upcoming fights</h3>
+<h3>Fight schedule</h3>
+<p class="note">Early preview · Schedules may change. Check official sources.</p>
 <div id="events"></div>
+</section>
+<section id="videos" hidden>
+<h3>YouTube fight finder</h3>
+<p>Find livestreams, free fights, highlights and replays. Availability varies by country.</p>
+<div id="channels"></div>
+</section>
 </main>
-<footer>WHEN'S THE FIGHT? © 2026<br>Independent combat sports schedule.</footer>
+<footer>WHEN'S THE FIGHT? © 2026<br>Independent combat sports calendar.<br>Not affiliated with listed promotions.</footer>
 <script>
 const events=[
-{sport:"MMA",name:"UFC Fight Night",place:"Las Vegas, USA",date:"2026-12-13T03:00:00Z"},
-{sport:"Boxing",name:"Heavyweight Boxing",place:"London, UK",date:"2026-12-12T22:00:00Z"},
-{sport:"Bare Knuckle",name:"BKFC Fight Night",place:"Miami, USA",date:"2026-12-13T01:00:00Z"},
-{sport:"Misfits",name:"Misfits Boxing",place:"Manchester, UK",date:"2026-12-12T19:00:00Z"},
-{sport:"Kickboxing",name:"International Fight Night",place:"Tokyo, Japan",date:"2026-12-13T09:00:00Z"}
+{name:"ONE Samurai 6",sport:"Mixed Combat",place:"Yokohama Buntai, Japan",date:"2026-12-02T08:30:00Z",day:"2 December 2026",url:"https://www.onefc.com/events/",watch:"https://watch.onefc.com/"},
+{name:"ONE Friday Fights 181",sport:"Mixed Combat",place:"Lumpinee Stadium, Thailand",date:"2026-12-04T11:30:00Z",day:"4 December 2026",url:"https://www.onefc.com/events/one-friday-fights-181/",watch:"https://watch.onefc.com/"},
+{name:"BKFC: Pague vs Richman",sport:"Bare Knuckle",place:"Hershey, Pennsylvania, USA",date:null,day:"4 December 2026 (venue date)",url:"https://www.bkfc.com/events/bkfc-fight-night-hershey"},
+{name:"ONE Friday Fights 182",sport:"Mixed Combat",place:"Lumpinee Stadium, Thailand",date:"2026-12-11T11:30:00Z",day:"11 December 2026",url:"https://www.onefc.com/events/one-friday-fights-182/",watch:"https://watch.onefc.com/"},
+{name:"BKFC 97: Henry vs Collard",sport:"Bare Knuckle",place:"Hollywood, Florida, USA",date:null,day:"11 December 2026 (venue date)",url:"https://www.bkfc.com/events/bkfc-hollywood-3"},
+{name:"ONE Friday Fights 183",sport:"Mixed Combat",place:"Lumpinee Stadium, Thailand",date:"2026-12-18T11:30:00Z",day:"18 December 2026",url:"https://www.onefc.com/events/one-friday-fights-183/",watch:"https://watch.onefc.com/"},
+{name:"ONE Fight Night 50",sport:"Mixed Combat",place:"Lumpinee Stadium, Thailand",date:"2026-12-19T02:00:00Z",day:"19 December 2026",url:"https://www.onefc.com/events/onefightnight50/"}
 ];
+const channels=["Gorilla Promotions","Unhinged Boxing","Misfits Boxing","ONE Championship","BKFC","Top Dog FC","Gamebred Bareknuckle","Matchroom Boxing","Queensberry Promotions","UFC","PFL","GLORY Kickboxing"];
 const zone=document.getElementById("zone");
 const local=Intl.DateTimeFormat().resolvedOptions().timeZone;
 const zones=Intl.supportedValuesOf?Intl.supportedValuesOf("timeZone"):["Europe/London","America/New_York","America/Los_Angeles","Asia/Tokyo","Australia/Sydney","Asia/Dubai"];
 [...new Set([local,...zones])].forEach(z=>{
-const option=document.createElement("option");
-option.value=z;
-option.textContent=z.replace(/_/g," ");
-zone.appendChild(option);
+let o=document.createElement("option");
+o.value=z;o.textContent=z.replace(/_/g," ");
+zone.appendChild(o);
 });
 zone.value=local;
 let selected="All";
-const sports=["All","Boxing","MMA","Bare Knuckle","Misfits","Kickboxing","Muay Thai"];
-sports.forEach(s=>{
-const b=document.createElement("button");
+["All","Boxing","MMA","Bare Knuckle","Misfits","Kickboxing","Muay Thai","Mixed Combat"].forEach(s=>{
+let b=document.createElement("button");
 b.textContent=s;
 if(s==="All")b.classList.add("active");
 b.onclick=()=>{
 selected=s;
-document.querySelectorAll("button").forEach(x=>x.classList.remove("active"));
-b.classList.add("active");
-render();
+document.querySelectorAll("#filters button").forEach(x=>x.classList.remove("active"));
+b.classList.add("active");render();
 };
 document.getElementById("filters").appendChild(b);
 });
-function render(){
-const q=document.getElementById("search").value.toLowerCase();
-const results=events.filter(e=>(selected==="All"||e.sport===selected)&&(e.name+" "+e.place+" "+e.sport).toLowerCase().includes(q)).sort((a,b)=>new Date(a.date)-new Date(b.date));
-document.getElementById("events").innerHTML=results.map(e=>{
-const time=new Date(e.date).toLocaleString("en-GB",{timeZone:zone.value,weekday:"long",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
-return `<article class="event"><div class="tag">${e.sport.toUpperCase()} · DEMO</div><h2>${e.name}</h2><p>${e.place}</p><div class="time">${time}</div><div class="note">${zone.value} · Example start time</div><p class="note">Viewing and ticket information coming soon.</p></article>`;
-}).join("")||"<p>No matching events.</p>";
+["Fight schedule","YouTube fights"].forEach((s,i)=>{
+let b=document.createElement("button");
+b.textContent=s;
+if(i===0)b.classList.add("active");
+b.onclick=()=>{
+document.getElementById("schedule").hidden=i!==0;
+document.getElementById("videos").hidden=i!==1;
+document.querySelectorAll("#nav button").forEach(x=>x.classList.remove("active"));
+b.classList.add("active");
+};
+document.getElementById("nav").appendChild(b);
+});
+function countdown(date){
+if(!date)return "Start time awaiting verification";
+let t=new Date(date)-Date.now();
+if(t<=0)return "Scheduled start has passed";
+let d=Math.floor(t/86400000);
+let h=Math.floor(t/3600000)%24;
+let m=Math.floor(t/60000)%60;
+return "Starts in "+d+"d "+h+"h "+m+"m";
 }
+function render(){
+let q=document.getElementById("search").value.toLowerCase();
+let results=events.filter(e=>(selected==="All"||selected===e.sport||(e.sport==="Mixed Combat"&&["MMA","Muay Thai","Kickboxing"].includes(selected)))&&(e.name+" "+e.place+" "+e.sport).toLowerCase().includes(q));
+document.getElementById("events").innerHTML=results.map(e=>{
+let time=e.date?new Date(e.date).toLocaleString("en-GB",{timeZone:zone.value,weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):e.day;
+return `<article class="card">
+<div class="tag">${e.sport.toUpperCase()}</div>
+<h2>${e.name}</h2>
+<p>${e.place}</p>
+<div class="time">${time}</div>
+<div class="count">${countdown(e.date)}</div>
+<div class="note">${e.date?"Event start · Your selected time zone":"Local date · Exact time unverified"}<br>Main-event walkout: TBC</div>
+<div class="links">
+<a class="link" href="${e.url}" target="_blank" rel="noopener">Official event / Tickets</a>
+<a class="link red" href="${e.watch||e.url}" target="_blank" rel="noopener">Viewing information</a>
+</div></article>`;
+}).join("")||"<p>No matching events added yet.</p>";
+}
+document.getElementById("channels").innerHTML=channels.map(c=>`<article class="card">
+<div class="tag">YOUTUBE DISCOVERY</div>
+<h2>${c}</h2>
+<p class="note">Look for authorised promotion uploads and livestreams.</p>
+<div class="links">
+<a class="link red" href="https://www.youtube.com/results?search_query=${encodeURIComponent(c+" official fights")}" target="_blank" rel="noopener">Find fights on YouTube</a>
+<a class="link" href="https://www.youtube.com/results?search_query=${encodeURIComponent(c+" live")}" target="_blank" rel="noopener">Find live streams</a>
+</div></article>`).join("");
 zone.onchange=render;
 document.getElementById("search").oninput=render;
 render();
+setInterval(render,60000);
 </script>
 </body>
 </html>
