@@ -1,39 +1,136 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>When's The Fight? | Global Fight Schedule</title>
-<meta name="description" content="Worldwide combat sports schedules, local fight times, tickets and official viewing information.">
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#0e0f12;color:#fff;font-family:Arial,sans-serif}
-header{background:#18191e;padding:25px 20px;border-bottom:3px solid #ff343e}
-h1{font-size:32px;letter-spacing:-1px;margin:0}
-h1 span{color:#ff343e}
-p{color:#aaa;line-height:1.5}
-main{max-width:850px;margin:auto;padding:16px}
-input,select,button{background:#24252b;border:1px solid #414247;border-radius:8px;color:white;padding:12px;font-size:15px}
-input,select{width:100%;margin-bottom:10px}
-.filters,.nav{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}
-button{cursor:pointer}
-button.active{background:#e52c36;border-color:#e52c36}
-.card{background:#1a1b20;border:1px solid #33343a;border-radius:12px;padding:18px;margin:12px 0}
-.tag{font-size:11px;color:#ff646a;font-weight:bold;letter-spacing:1px}
-h2{font-size:21px;margin:12px 0}
-.time{font-size:19px;font-weight:bold}
-.count{color:#ff646a;font-size:14px;font-weight:bold;margin:10px 0}
-.note{color:#aaa;font-size:12px}
-.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
-a.link{display:inline-block;text-decoration:none;color:white;background:#303139;border-radius:7px;padding:11px;font-size:13px}
-a.red{background:#d92530}
-footer{padding:25px;text-align:center;font-size:12px;color:#999}
-</style>
-</head>
-<body>
-<header>
-<h1>WHEN'S THE <span>FIGHT?</span></h1>
+<script>
+document.title="FIGHTS2NIGHT | Worldwide Combat Sports Guide";
+document.querySelector("header").innerHTML=`
+<div class="brandlabel">GLOBAL COMBAT SPORTS GUIDE</div>
+<h1>FIGHTS<span>2</span>NIGHT</h1>
+<p>Every fight. Every channel. Everywhere.</p>
+<div class="sportsline">BOXING • MMA • BARE KNUCKLE • KICKBOXING</div>
+`;
+document.querySelector("footer").innerHTML=`
+<strong>FIGHTS2NIGHT © 2026</strong><br>
+Your worldwide combat sports guide.<br>
+Independent platform. Not affiliated with listed promotions.
+`;
+document.querySelector("#schedule h3").textContent="Upcoming fights";
+document.querySelector("#videos h3").textContent="Free fights & livestreams";
+document.querySelector("#nav button:last-child").textContent="YouTube fights";
+document.querySelector("#search").placeholder="Search fighters, events or venues...";
+const upgrade=document.createElement("style");
+upgrade.textContent=`
+body{
+background:#090b10;
+font-family:system-ui,Arial,sans-serif;
+}
+header{
+background:linear-gradient(125deg,#181c25,#090b10 65%,#391015);
+padding:32px 18px;
+text-align:center;
+border-bottom:2px solid #ff303c;
+}
+header h1{
+font-size:clamp(36px,9vw,64px);
+font-weight:950;
+letter-spacing:-2px;
+font-style:italic;
+}
+header h1 span{color:#ff303c}
+header p{
+font-size:14px;
+color:#d0d3da;
+margin:8px 0 18px;
+}
+.brandlabel{
+font-size:10px;
+letter-spacing:3px;
+color:#ff525c;
+font-weight:800;
+margin-bottom:10px;
+}
+.sportsline{
+font-size:10px;
+letter-spacing:1px;
+color:#a6aab4;
+}
+main{max-width:1000px}
+.nav{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:8px;
+margin-bottom:24px;
+}
+.nav button{
+font-weight:800;
+padding:15px 8px;
+}
+.filters{
+flex-wrap:nowrap;
+overflow-x:auto;
+padding-bottom:8px;
+}
+.filters button{
+white-space:nowrap;
+font-size:12px;
+padding:10px 14px;
+border-radius:30px;
+}
+input,select{
+background:#151923;
+border:1px solid #303541;
+padding:14px;
+}
+label{
+display:block;
+font-size:12px;
+color:#a6aab4;
+margin-bottom:8px;
+}
+.card{
+background:linear-gradient(135deg,#191d27,#11141b);
+border:1px solid #303541;
+border-left:3px solid #ff303c;
+border-radius:12px;
+padding:20px;
+margin:15px 0;
+}
+.card h2{
+font-size:22px;
+font-weight:800;
+}
+.tag{
+display:inline-block;
+background:#35171e;
+padding:6px 9px;
+border-radius:5px;
+color:#ff6570;
+}
+.time{
+font-size:22px;
+color:#fff;
+}
+.count{
+background:#101218;
+padding:12px;
+border-radius:7px;
+color:#ff6570;
+}
+.links a{
+flex:1;
+text-align:center;
+font-weight:700;
+}
+a.red,button.active{
+background:#e82938;
+border-color:#e82938;
+}
+footer{
+border-top:1px solid #252a34;
+line-height:1.8;
+}
+`;
+document.head.appendChild(upgrade);
+</script>
+
 <p>Every fight. Everywhere. Your time.</p>
 </header>
 <main>
