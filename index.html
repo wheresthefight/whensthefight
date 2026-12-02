@@ -237,3 +237,108 @@ setInterval(render,60000);
 </script>
 </body>
 </html>
+
+name: YouTube Fight Updates
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+  push:
+    paths:
+      - '.github/workflows/youtube.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch YouTube fights
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os, json, urllib.request, urllib.parse
+          from datetime import datetime, timezone
+
+          key = os.environ["YOUTUBE_API_KEY"]
+          if not key:
+              raise RuntimeError("YouTube API key missing")
+
+          channels = [
+              "@ONEChampionship",
+              "@UFC",
+              "@MatchroomBoxing",
+              "@QueensberryPromotions",
+              "@BKFC",
+              "@PFLMMA",
+              "@GLORYkickboxing",
+              "@MisfitsBoxing"
+          ]
+
+          def api(endpoint, params):
+              params["key"] = key
+              url = "https://www.googleapis.com/youtube/v3/" + endpoint
+              try:
+                  with urllib.request.urlopen(url + "?" + urllib.parse.urlencode(params), timeout=30) as response:
+                      return json.load(response)
+              except urllib.error.HTTPError as error:
+                  raise RuntimeError(f"YouTube API error: {error.code}") from None
+
+          videos = {}
+
+          for handle in channels:
+              channel = api("channels", {
+                  "part": "snippet",
+                  "forHandle": handle
+              }).get("items", [])
+
+              if not channel:
+                  continue
+
+              channel_id = channel[0]["id"]
+
+              for mode in ["recent", "live", "upcoming"]:
+                  params = {
+                      "part": "snippet",
+                      "channelId": channel_id,
+                      "type": "video",
+                      "order": "date",
+                      "maxResults": 5
+                  }
+
+                  if mode != "recent":
+                      params["eventType"] = mode
+
+                  for item in api("search", params).get("items", []):
+                      s = item["snippet"]
+                      vid = item["id"]["videoId"]
+                      videos[vid] = {
+                          "title": s["title"],
+                          "channel": s["channelTitle"],
+                          "published": s["publishedAt"],
+                          "status": s["liveBroadcastContent"],
+                          "thumbnail": s["thumbnails"]["medium"]["url"],
+                          "url": "https://www.youtube.com/watch?v=" + vid
+                      }
+
+          with open("youtube.json", "w") as f:
+              json.dump({
+                  "updated": datetime.now(timezone.utc).isoformat(),
+                  "videos": list(videos.values())
+              }, f, indent=2)
+
+          print("Videos collected:", len(videos))
+          PY
+
+      - name: Save updates
+        run: |
+          git config user.name "FIGHTS2NIGHT Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add youtube.json
+          git diff --cached --quiet || git commit -m "Update YouTube fight listings"
+          git push
