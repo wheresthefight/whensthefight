@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-09T01:27:47.772787+00:00",
+  "updated": "2026-12-09T07:54:56.264986+00:00",
   "videos": [
+    {
+      "title": "No OFF switch \ud83d\ude24 Rifdean Masdor brings the heat against Songchainoi at The Inner Circle 42!",
+      "channel": "ONE Championship",
+      "published": "2026-12-09T07:00:09Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/sY0zYDQ-MMg/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=sY0zYDQ-MMg"
+    },
+    {
+      "title": "CHAOTIC \ud83d\ude31 Tang Kai defends his crown from Enkh-Orgil Baatarkhuu at The Inner Circle 42?",
+      "channel": "ONE Championship",
+      "published": "2026-12-09T03:00:35Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/34GS0aSzhlM/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=34GS0aSzhlM"
+    },
+    {
+      "title": "The Battle of the JOHANS \ud83d\udca5 Johan Estupinan vs. Johan Ghazali | FULL FIGHT COUNTDOWN",
+      "channel": "ONE Championship",
+      "published": "2026-12-09T03:00:06Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/3GoXoytU5qQ/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=3GoXoytU5qQ"
+    },
     {
       "title": "From the Archives \ud83c\udf9e\ufe0f This exchange between Mehdi Zatout and Asa Ten Pow was CRAZY! \ud83d\ude31",
       "channel": "ONE Championship",
@@ -16,30 +40,6 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/ybLWb-fLTIQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ybLWb-fLTIQ"
-    },
-    {
-      "title": "Salsa time \ud83d\udd7a Who\u2019s got better moves? Johan Ghazali vs. Johan Estupinan II at The Inner Circle 42!",
-      "channel": "ONE Championship",
-      "published": "2026-12-08T20:00:29Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/VCBTURKG7hw/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=VCBTURKG7hw"
-    },
-    {
-      "title": "Pressure on MAX \ud83d\ude24 Songchainoi collides with Rifdean Masdor at The Inner Circle 42!",
-      "channel": "ONE Championship",
-      "published": "2026-12-08T15:00:30Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/pwSa4pYFZAI/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=pwSa4pYFZAI"
-    },
-    {
-      "title": "The Friendliest NIGHTMARE in MMA \ud83d\ude24\ud83c\uddf2\ud83c\uddf3 Enkh-Orgil Baatarkhuu\u2019s INSANE Highlights",
-      "channel": "ONE Championship",
-      "published": "2026-12-08T13:30:24Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/OtnjbmqneiI/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=OtnjbmqneiI"
     },
     {
       "title": "Alex Pereira gets a royal knight&#39;s welcome #ufc335",
@@ -90,14 +90,6 @@
       "url": "https://www.youtube.com/watch?v=yv1F1gp0Fx0"
     },
     {
-      "title": "UFC 335: Pre-Fight Press Conference",
-      "channel": "UFC",
-      "published": "2026-12-07T17:26:05Z",
-      "status": "upcoming",
-      "thumbnail": "https://i.ytimg.com/vi/MmQuImEcmpo/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=MmQuImEcmpo"
-    },
-    {
       "title": "UFC 335: Morning Weigh-In Show",
       "channel": "UFC",
       "published": "2026-12-07T17:23:30Z",
@@ -120,6 +112,14 @@
       "status": "upcoming",
       "thumbnail": "https://i.ytimg.com/vi/5b6_J7Jsl2g/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=5b6_J7Jsl2g"
+    },
+    {
+      "title": "UFC 335: Post-Fight Press Conference",
+      "channel": "UFC",
+      "published": "2026-12-07T17:11:08Z",
+      "status": "upcoming",
+      "thumbnail": "https://i.ytimg.com/vi/6TRD7O1v3jw/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=6TRD7O1v3jw"
     },
     {
       "title": "Secure Legacy. Shakur Stevenson Resigns With Eddie Hearn&#39;s Matchroom Boxing!",
@@ -232,6 +232,14 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/D8mp4i3_2hU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=D8mp4i3_2hU"
+    },
+    {
+      "title": "BABA YAGA PLAYS CHESS BETWEEN ROUNDS, THEN FINISHES THE FIGHT! \u265f\ufe0f\ud83d\udc4a\ud83d\udca5",
+      "channel": "Bare Knuckle Fighting Championship",
+      "published": "2026-12-09T03:44:46Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/j53dPxY7iDA/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=j53dPxY7iDA"
     },
     {
       "title": "HOWARD DAVIS vs JIMMIE RIVERA! \u2694\ufe0f\ud83d\udd25 A wild BKFC debut battle ends in a DRAW! \ud83d\udc4a\ud83d\udca5",
