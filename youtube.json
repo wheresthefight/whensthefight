@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-08T19:08:42.562791+00:00",
+  "updated": "2026-12-09T01:27:47.772787+00:00",
   "videos": [
+    {
+      "title": "From the Archives \ud83c\udf9e\ufe0f This exchange between Mehdi Zatout and Asa Ten Pow was CRAZY! \ud83d\ude31",
+      "channel": "ONE Championship",
+      "published": "2026-12-09T01:00:23Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/a5S_6vY6qKg/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=a5S_6vY6qKg"
+    },
+    {
+      "title": "Entertainment GUARANTEED \ud83c\udf7f Johan Estupinan vs. Johan Ghazali II at The Inner Circle 42! Who wins?",
+      "channel": "ONE Championship",
+      "published": "2026-12-08T23:00:08Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/ybLWb-fLTIQ/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ybLWb-fLTIQ"
+    },
+    {
+      "title": "Salsa time \ud83d\udd7a Who\u2019s got better moves? Johan Ghazali vs. Johan Estupinan II at The Inner Circle 42!",
+      "channel": "ONE Championship",
+      "published": "2026-12-08T20:00:29Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/VCBTURKG7hw/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=VCBTURKG7hw"
+    },
     {
       "title": "Pressure on MAX \ud83d\ude24 Songchainoi collides with Rifdean Masdor at The Inner Circle 42!",
       "channel": "ONE Championship",
@@ -18,28 +42,12 @@
       "url": "https://www.youtube.com/watch?v=OtnjbmqneiI"
     },
     {
-      "title": "NONSTOP action \ud83d\udd25 Petsangwan edged Jomhod by split decision at ONE Friday Fights 181!",
-      "channel": "ONE Championship",
-      "published": "2026-12-08T13:00:37Z",
+      "title": "Alex Pereira gets a royal knight&#39;s welcome #ufc335",
+      "channel": "UFC",
+      "published": "2026-12-08T23:41:32Z",
       "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/HaoyNPf30-o/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=HaoyNPf30-o"
-    },
-    {
-      "title": "CHOPPED \ud83e\udeea",
-      "channel": "ONE Championship",
-      "published": "2026-12-08T12:00:03Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/gBN0pFqiksg/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=gBN0pFqiksg"
-    },
-    {
-      "title": "Taunt at your own risk \ud83e\udee3 Can Johan Ghazali get even with Johan Estupinan at The Inner Circle 42?",
-      "channel": "ONE Championship",
-      "published": "2026-12-08T11:00:29Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/J0BlQSFr3A4/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=J0BlQSFr3A4"
+      "thumbnail": "https://i.ytimg.com/vi/LUee_uZuwOM/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=LUee_uZuwOM"
     },
     {
       "title": "Charles Oliveira&#39;s Career So Far #ufc335",
@@ -72,14 +80,6 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/OdQRPS8k7t8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=OdQRPS8k7t8"
-    },
-    {
-      "title": "Alex Pereira is ready to get his first heavyweight win! #ufc335",
-      "channel": "UFC",
-      "published": "2026-12-07T18:23:06Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/oKkJjR7lDM0/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=oKkJjR7lDM0"
     },
     {
       "title": "BANGER FIGHTS FROM UFC FIGHTERS on UFC 335",
@@ -122,6 +122,14 @@
       "url": "https://www.youtube.com/watch?v=5b6_J7Jsl2g"
     },
     {
+      "title": "Secure Legacy. Shakur Stevenson Resigns With Eddie Hearn&#39;s Matchroom Boxing!",
+      "channel": "Matchroom Boxing",
+      "published": "2026-12-08T21:00:03Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/JDB3KkpStHM/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=JDB3KkpStHM"
+    },
+    {
       "title": "&quot;I Phoned Anthony Joshua To Get On!&quot; - Joe Cordina Tells Andre Ward | Matchroom Boxing",
       "channel": "Matchroom Boxing",
       "published": "2026-12-08T19:00:18Z",
@@ -152,14 +160,6 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/noDXWjfVRlY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=noDXWjfVRlY"
-    },
-    {
-      "title": "Anthony Joshua Shows Off Physique For Tyson Fury Fight \ud83d\udcaa",
-      "channel": "Matchroom Boxing",
-      "published": "2026-12-08T07:00:07Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/xkwGmBcKVfo/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=xkwGmBcKVfo"
     },
     {
       "title": "Michel Soro Vs George Liddard Press Conference | Monte Carlo Showdown VII | Matchroom Boxing",
@@ -234,6 +234,22 @@
       "url": "https://www.youtube.com/watch?v=D8mp4i3_2hU"
     },
     {
+      "title": "HOWARD DAVIS vs JIMMIE RIVERA! \u2694\ufe0f\ud83d\udd25 A wild BKFC debut battle ends in a DRAW! \ud83d\udc4a\ud83d\udca5",
+      "channel": "Bare Knuckle Fighting Championship",
+      "published": "2026-12-09T00:49:28Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/SoE3RqXpOV4/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=SoE3RqXpOV4"
+    },
+    {
+      "title": "FRANCESCO RICCHI vs ULY DIAZ! \ud83c\uddee\ud83c\uddf9\ud83d\udc4a RICCHI wins the interim BKFC middleweight title! \ud83c\udfc6 #BKFC",
+      "channel": "Bare Knuckle Fighting Championship",
+      "published": "2026-12-08T22:12:18Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/LvKY60T0Unk/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=LvKY60T0Unk"
+    },
+    {
       "title": "TOTAL DOMINATION FROM GORJAN &quot;GOGO&quot; SLAVESKI! \ud83d\udc4a GORJAN SLAVESKI vs JA&#39;FAR FORTT! \u2694\ufe0f",
       "channel": "Bare Knuckle Fighting Championship",
       "published": "2026-12-08T00:51:03Z",
@@ -256,22 +272,6 @@
       "status": "upcoming",
       "thumbnail": "https://i.ytimg.com/vi/vdqL-OeEh5w/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=vdqL-OeEh5w"
-    },
-    {
-      "title": "CONOR MCGREGOR &amp; ADIN ROSS REACT TO EL ZAMBO&#39;S KNOCKOUT! \ud83e\udd2f\ud83d\udca5",
-      "channel": "Bare Knuckle Fighting Championship",
-      "published": "2026-12-07T23:35:26Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/Bb57Kh5vSDw/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Bb57Kh5vSDw"
-    },
-    {
-      "title": "WHAT A KNOCKOUT FROM BABA YAGA! \ud83d\ude33 BRYCE HENRY vs CARLOS TRINIDAD-SNAKE! \u2694\ufe0f",
-      "channel": "Bare Knuckle Fighting Championship",
-      "published": "2026-12-07T21:52:13Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/Hdwysf-KbB4/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Hdwysf-KbB4"
     },
     {
       "title": "BKFC 97 HOLLYWOOD Full Pay Per View Event | Live!",
@@ -312,6 +312,14 @@
       "status": "upcoming",
       "thumbnail": "https://i.ytimg.com/vi/iyhzosj_2W8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=iyhzosj_2W8"
+    },
+    {
+      "title": "2026 MENA 12 | Full Event",
+      "channel": "PFL MMA",
+      "published": "2026-12-07T18:30:05Z",
+      "status": "upcoming",
+      "thumbnail": "https://i.ytimg.com/vi/xKoS4FPzyls/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=xKoS4FPzyls"
     },
     {
       "title": "2026 PFL Africa: Kigali | Full Event",
