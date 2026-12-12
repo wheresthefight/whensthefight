@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-12T13:26:30.332287+00:00",
+  "updated": "2026-12-12T19:18:40.234709+00:00",
   "videos": [
+    {
+      "title": "Punches in BUNCHES \ud83d\udca5 Suablack meets Jordan Estupinan at ONE Fight Night 50!",
+      "channel": "ONE Championship",
+      "published": "2026-12-12T15:00:27Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/rzfm7VRV1_c/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=rzfm7VRV1_c"
+    },
     {
       "title": "Power on display \ud83d\udd25 Is Nabil Anane taking Nico Carrillo\u2019s crown at The Inner Circle 43?",
       "channel": "ONE Championship",
@@ -32,14 +40,6 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/YVHFTBVdiHA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=YVHFTBVdiHA"
-    },
-    {
-      "title": "No PAIN \ud83d\udcaa Ferrari takes on Denis Souza Jr. at ONE Fight Night 50!",
-      "channel": "ONE Championship",
-      "published": "2026-12-12T07:00:23Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/jyXRmEDFl6w/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=jyXRmEDFl6w"
     },
     {
       "title": "UFC 335 Embedded: Vlog Series - Episode 6",
@@ -98,10 +98,34 @@
       "url": "https://www.youtube.com/watch?v=6TRD7O1v3jw"
     },
     {
+      "title": "Dmitry Bivol Vs Callum Smith Fight Highlights | Matchroom Boxing",
+      "channel": "Matchroom Boxing",
+      "published": "2026-12-12T18:04:52Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/Q8a1k1Wo8Yc/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Q8a1k1Wo8Yc"
+    },
+    {
+      "title": "And Still: Dmitry Bivol Outpoints Callum Smith To Retain World Titles",
+      "channel": "Matchroom Boxing",
+      "published": "2026-12-12T18:00:20Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/f-ieESmpGCU/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=f-ieESmpGCU"
+    },
+    {
+      "title": "Eddie Hearn On Fury Vs Joshua: &quot;The Game Plan Was To Start Fast!&quot;",
+      "channel": "Matchroom Boxing",
+      "published": "2026-12-12T16:56:05Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/4mkPF3k5I4U/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=4mkPF3k5I4U"
+    },
+    {
       "title": "Post-Fight Scenes: Anthony Joshua Beats Tyson Fury | Matchroom Boxng",
       "channel": "Matchroom Boxing",
       "published": "2026-12-12T13:25:46Z",
-      "status": "live",
+      "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/dXm2zDsjUK8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=dXm2zDsjUK8"
     },
@@ -112,30 +136,6 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/rLpxx1FXVnU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=rLpxx1FXVnU"
-    },
-    {
-      "title": "No Mercy \ud83e\ude78 Anthony Joshua&#39;s COLD Celebration To Tyson Fury After Decision",
-      "channel": "Matchroom Boxing",
-      "published": "2026-12-12T06:30:35Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/fnCqDGoG2Lw/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=fnCqDGoG2Lw"
-    },
-    {
-      "title": "&quot;I&#39;m So Proud Of Anthony Joshua, I Gave Fury 3/4 Rounds Max!&quot; - Eddie Hearn",
-      "channel": "Matchroom Boxing",
-      "published": "2026-12-12T04:27:09Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/CUANfiBbTRI/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=CUANfiBbTRI"
-    },
-    {
-      "title": "Tyson Fury Vs Anthony Joshua Live Watchalong From Monaco | Matchroom Boxing",
-      "channel": "Matchroom Boxing",
-      "published": "2026-12-12T03:00:58Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/58_bw6E1fZU/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=58_bw6E1fZU"
     },
     {
       "title": "Out to witness another huge night of heavyweight action \ud83d\udca5",
@@ -253,7 +253,7 @@
       "title": "2026 PFL Africa: Kigali | Full Event",
       "channel": "PFL MMA",
       "published": "2026-12-07T18:25:32Z",
-      "status": "upcoming",
+      "status": "live",
       "thumbnail": "https://i.ytimg.com/vi/Yv61PGqT59I/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Yv61PGqT59I"
     },
