@@ -1,11 +1,27 @@
 {
-  "updated": "2026-12-18T01:01:33.310492+00:00",
+  "updated": "2026-12-18T07:04:10.324530+00:00",
   "videos": [
+    {
+      "title": "Rodtang in his corner \ud83d\udcaa Catch Sangarthit at The Inner Circle 43 and Suablack at ONE Fight Night 50!",
+      "channel": "ONE Championship",
+      "published": "2026-12-18T07:00:26Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/2No8R0tewVI/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=2No8R0tewVI"
+    },
+    {
+      "title": "Round \u270c\ufe0f Can Nabil Anane score another knockout against Nico Carrillo at The Inner Circle 43?",
+      "channel": "ONE Championship",
+      "published": "2026-12-18T03:00:15Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/7mCAfWAspgY/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=7mCAfWAspgY"
+    },
     {
       "title": "ROUND TWO \u270c\ufe0f\ud83d\udd25 Nico Carrillo vs. Nabil Anane II | Full Fight Countdown",
       "channel": "ONE Championship",
       "published": "2026-12-18T01:00:11Z",
-      "status": "live",
+      "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/zHkQwq8NUsE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=zHkQwq8NUsE"
     },
@@ -24,22 +40,6 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/SVeJrsnGjdA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=SVeJrsnGjdA"
-    },
-    {
-      "title": "Time to SHINE \ud83d\udc8e Will Olivia Bahsous defeat Rabiatul Yunus at The Inner Circle 43?",
-      "channel": "ONE Championship",
-      "published": "2026-12-17T20:00:26Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/e5SjqlT8bNo/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=e5SjqlT8bNo"
-    },
-    {
-      "title": "Different BREED \ud83d\ude2e\u200d\ud83d\udca8 Can Sangarthit dominate Zhao Chongyang at The Inner Circle 43?",
-      "channel": "ONE Championship",
-      "published": "2026-12-17T15:00:13Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/xFy_u5HsgzY/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=xFy_u5HsgzY"
     },
     {
       "title": "\ud83d\udd34 [Live in HD] ONE Friday Fights 183: Jaradchai vs. Bosi",
@@ -242,6 +242,14 @@
       "url": "https://www.youtube.com/watch?v=qNwf0I2eFQo"
     },
     {
+      "title": "2026 PFL Lyon Press Conference",
+      "channel": "PFL MMA",
+      "published": "2026-12-18T01:58:58Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/iyhzosj_2W8/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=iyhzosj_2W8"
+    },
+    {
       "title": "Tempers Flare Ahead Of PFL Lyon! | Face 2 Face",
       "channel": "PFL MMA",
       "published": "2026-12-15T18:59:14Z",
@@ -272,14 +280,6 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/Flb4ob-evLE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Flb4ob-evLE"
-    },
-    {
-      "title": "THE NIGHT OF CHAMPIONS! | PFL Lyon 2025: Nemkov vs. Ferreira | Full Event",
-      "channel": "PFL MMA",
-      "published": "2026-12-12T22:00:38Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/bnxpG9Xg3TI/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=bnxpG9Xg3TI"
     },
     {
       "title": "WATCH LIVE: JAKE PAUL VS C\u00c9DRIC DOUMB\u00c9 | CEREMONIAL WEIGH-INS FROM DUBAI!",
@@ -368,14 +368,6 @@
       "status": "upcoming",
       "thumbnail": "https://i.ytimg.com/vi/4tyUJLHY-54/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=4tyUJLHY-54"
-    },
-    {
-      "title": "Chase DeMoor vs Andrei Arlovski | Official Weigh-In",
-      "channel": "Misfits Boxing",
-      "published": "2026-12-16T17:49:55Z",
-      "status": "upcoming",
-      "thumbnail": "https://i.ytimg.com/vi/RukKO-8I0gk/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=RukKO-8I0gk"
     }
   ]
 }
