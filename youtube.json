@@ -1,13 +1,37 @@
 {
-  "updated": "2026-12-17T18:50:49.067949+00:00",
+  "updated": "2026-12-18T01:01:33.310492+00:00",
   "videos": [
     {
       "title": "ROUND TWO \u270c\ufe0f\ud83d\udd25 Nico Carrillo vs. Nabil Anane II | Full Fight Countdown",
       "channel": "ONE Championship",
-      "published": "2026-12-17T15:54:04Z",
-      "status": "upcoming",
+      "published": "2026-12-18T01:00:11Z",
+      "status": "live",
       "thumbnail": "https://i.ytimg.com/vi/zHkQwq8NUsE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=zHkQwq8NUsE"
+    },
+    {
+      "title": "Straight to BUSINESS \ud83d\udc4a Will Aliff fend off Abdallah Ondash at The Inner Circle 43?",
+      "channel": "ONE Championship",
+      "published": "2026-12-18T01:00:38Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/F2VZpL-uSnQ/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=F2VZpL-uSnQ"
+    },
+    {
+      "title": "Run it BACK \ud83d\udd25 Who takes the rematch between Nabil Anane and Nico Carrillo at The Inner Circle 43?",
+      "channel": "ONE Championship",
+      "published": "2026-12-17T23:00:39Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/SVeJrsnGjdA/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=SVeJrsnGjdA"
+    },
+    {
+      "title": "Time to SHINE \ud83d\udc8e Will Olivia Bahsous defeat Rabiatul Yunus at The Inner Circle 43?",
+      "channel": "ONE Championship",
+      "published": "2026-12-17T20:00:26Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/e5SjqlT8bNo/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=e5SjqlT8bNo"
     },
     {
       "title": "Different BREED \ud83d\ude2e\u200d\ud83d\udca8 Can Sangarthit dominate Zhao Chongyang at The Inner Circle 43?",
@@ -18,36 +42,20 @@
       "url": "https://www.youtube.com/watch?v=xFy_u5HsgzY"
     },
     {
-      "title": "Tree: 0, Suablack: 1 \ud83c\udf4c Will Suablack to chop down Jordan Estupinan at ONE Fight Night 50?",
-      "channel": "ONE Championship",
-      "published": "2026-12-17T13:00:17Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/vueWQ2EHcMI/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=vueWQ2EHcMI"
-    },
-    {
-      "title": "Final STAREDOWN \ud83d\udc40 The stars of The Inner Circle 43 face off ahead of tomorrow\u2019s action!",
-      "channel": "ONE Championship",
-      "published": "2026-12-17T12:30:33Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/jxm8So1Kx8Q/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=jxm8So1Kx8Q"
-    },
-    {
-      "title": "Boss MOVES \ud83d\ude0e Who\u2019s backing Nabil Anane to beat Nico Carrillo at The Inner Circle 43?",
-      "channel": "ONE Championship",
-      "published": "2026-12-17T11:30:38Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/koXOmmM0XS0/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=koXOmmM0XS0"
-    },
-    {
       "title": "\ud83d\udd34 [Live in HD] ONE Friday Fights 183: Jaradchai vs. Bosi",
       "channel": "ONE Championship",
       "published": "2026-12-14T06:17:56Z",
       "status": "upcoming",
       "thumbnail": "https://i.ytimg.com/vi/F9LT0qMwImU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=F9LT0qMwImU"
+    },
+    {
+      "title": "Which was your favorite? #ufcshorts",
+      "channel": "UFC",
+      "published": "2026-12-17T19:29:53Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/YpPo9We9K_s/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=YpPo9We9K_s"
     },
     {
       "title": "Anderson Silva vs Daniel Cormier | FULL FIGHT",
@@ -82,14 +90,6 @@
       "url": "https://www.youtube.com/watch?v=V8dGPVGi_EE"
     },
     {
-      "title": "Crowd reaction to Alex Pereiras KO #ufc335",
-      "channel": "UFC",
-      "published": "2026-12-13T14:00:40Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/jekwvNuCp2Q/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=jekwvNuCp2Q"
-    },
-    {
       "title": "EVERY MAIN EVENT FIGHT from 2026 \ud83d\udea8",
       "channel": "UFC",
       "published": "2026-12-03T17:46:34Z",
@@ -104,6 +104,22 @@
       "status": "upcoming",
       "thumbnail": "https://i.ytimg.com/vi/i4R2IlMI6UU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=i4R2IlMI6UU"
+    },
+    {
+      "title": "Emotional Charlie Edwards Receives Early Xmas Present Before Fight In Ghana \ud83e\udd79",
+      "channel": "Matchroom Boxing",
+      "published": "2026-12-17T21:32:27Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/sopmT4aZLHg/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=sopmT4aZLHg"
+    },
+    {
+      "title": "Eddie Hearn On Bam Rodriguez Vs Naoya Inoue Talks: &quot;The Offer Was Off!&quot;",
+      "channel": "Matchroom Boxing",
+      "published": "2026-12-17T21:00:30Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/h9lwy1xUuYo/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=h9lwy1xUuYo"
     },
     {
       "title": "&quot;Shakur Stevenson Vs Raymond Muratalla Is Agreed&quot; - Eddie Hearn",
@@ -128,22 +144,6 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/Yxk5kLIq5F8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Yxk5kLIq5F8"
-    },
-    {
-      "title": "FIRST FACE OFF: Jarrell Big Baby Miller Vs Tony Yoka",
-      "channel": "Matchroom Boxing",
-      "published": "2026-12-16T23:11:07Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/u-mYw9hjmbA/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=u-mYw9hjmbA"
-    },
-    {
-      "title": "&quot;Beterbiev Trilogy Makes Sense For Dmitry Bivol!&quot; - Eddie Hearn",
-      "channel": "Matchroom Boxing",
-      "published": "2026-12-16T19:15:12Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/wJSCRU4Lb3k/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=wJSCRU4Lb3k"
     },
     {
       "title": "Jarrell Miller Vs Tony Yoka Weigh In | Matchroom Boxing",
@@ -322,44 +322,44 @@
       "url": "https://www.youtube.com/watch?v=V5Lue4hXeaU"
     },
     {
-      "title": "Chase DeMoor vs Andrei Arlovski | Face Off | Misfits Boxing",
+      "title": "Another angle of that RKO \ud83d\udc40 #misfitsboxing",
       "channel": "Misfits Boxing",
-      "published": "2026-12-17T16:10:33Z",
+      "published": "2026-12-17T23:17:45Z",
       "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/07B1qRdmCDs/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=07B1qRdmCDs"
+      "thumbnail": "https://i.ytimg.com/vi/m4FjzmGR22A/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=m4FjzmGR22A"
     },
     {
-      "title": "Seyvn and Issis went crazy at the presser \ud83d\udc40 #misfitsboxing",
+      "title": "Chase DeMoor wasn\u2019t waiting for his face off with Andrei Arlovski \ud83d\udc40 #misfitsboxing",
       "channel": "Misfits Boxing",
-      "published": "2026-12-17T01:01:09Z",
+      "published": "2026-12-17T23:13:54Z",
       "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/hRnK0gGXKCs/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=hRnK0gGXKCs"
+      "thumbnail": "https://i.ytimg.com/vi/_0ITsna1P30/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=_0ITsna1P30"
     },
     {
-      "title": "Another angle of that slap \ud83d\udc4b #misfitsboxing",
+      "title": "Chase DeMoor and Andrei Arlovski face to face for the final time \ud83d\udc40 #misfitsboxing",
       "channel": "Misfits Boxing",
-      "published": "2026-12-17T00:56:23Z",
+      "published": "2026-12-17T23:06:13Z",
       "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/g0vxoMMEjdg/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=g0vxoMMEjdg"
+      "thumbnail": "https://i.ytimg.com/vi/l8JoYwxRBk4/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=l8JoYwxRBk4"
     },
     {
-      "title": "Chase DeMoor almost got Natan Marcon back \ud83d\udc40 #misfitsboxing",
+      "title": "Expect tag team chaos tomorrow night \ud83d\udd25 #misfitsboxing",
       "channel": "Misfits Boxing",
-      "published": "2026-12-17T00:49:55Z",
+      "published": "2026-12-17T23:03:12Z",
       "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/Y3jWeQM1kio/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Y3jWeQM1kio"
+      "thumbnail": "https://i.ytimg.com/vi/iqggxTPbmuA/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=iqggxTPbmuA"
     },
     {
-      "title": "What is going on? \u2620\ufe0f #misfitsboxing",
+      "title": "Fox The G and Charles Bennett go toe to toe tomorrow night \ud83d\udc40 #misfitsboxing",
       "channel": "Misfits Boxing",
-      "published": "2026-12-17T00:29:57Z",
+      "published": "2026-12-17T23:01:15Z",
       "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/rgaKzClKmc0/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=rgaKzClKmc0"
+      "thumbnail": "https://i.ytimg.com/vi/J0ZoQvwOVog/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=J0ZoQvwOVog"
     },
     {
       "title": "Chase DeMoor vs Andrei Arlovski | LIVE Prelims",
