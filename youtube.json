@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-21T01:33:39.721172+00:00",
+  "updated": "2026-12-21T07:28:24.340966+00:00",
   "videos": [
+    {
+      "title": "Picture PERFECT \ud83c\udfaf",
+      "channel": "ONE Championship",
+      "published": "2026-12-21T07:00:32Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/CoUE5Z3zPX0/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=CoUE5Z3zPX0"
+    },
+    {
+      "title": "Plot TWIST \ud83e\udd2f Otis Waghorn turned the tables on Kongklai in his ONE Friday Fights debut!",
+      "channel": "ONE Championship",
+      "published": "2026-12-21T03:00:30Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/ji0yTQgqr7k/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ji0yTQgqr7k"
+    },
     {
       "title": "FLAWLESS\ud83d\udc4c",
       "channel": "ONE Championship",
@@ -24,22 +40,6 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/IMZmk3rmDAc/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=IMZmk3rmDAc"
-    },
-    {
-      "title": "Statement MADE \ud83d\udca5 Joachim Ouraghi turned heads with a spectacular knockout of Gingsanglek!",
-      "channel": "ONE Championship",
-      "published": "2026-12-20T15:00:36Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/KfMaOMjSUWI/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=KfMaOMjSUWI"
-    },
-    {
-      "title": "Comeback MODE \ud83e\udd2f Jelte Blommaert came back swinging after being dropped by Li Guozhen!",
-      "channel": "ONE Championship",
-      "published": "2026-12-20T13:00:08Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/mCYBdgr8Feo/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=mCYBdgr8Feo"
     },
     {
       "title": "BIGGET UPSET EVER #ufcshorts",
@@ -128,14 +128,6 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/2eYSTGztV2M/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=2eYSTGztV2M"
-    },
-    {
-      "title": "LIVE Prelim Fight: Divine Omojor Vs Ignatius Onyango | Miller Vs Yoka Undercard | Matchroom Boxing",
-      "channel": "Matchroom Boxing",
-      "published": "2026-12-20T17:33:38Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/HKIUX0ASpOw/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=HKIUX0ASpOw"
     },
     {
       "title": "An all-action end to 2026 \ud83d\udd25",
@@ -282,6 +274,22 @@
       "url": "https://www.youtube.com/watch?v=-e2CsrNn3oY"
     },
     {
+      "title": "FULL FIGHT | 80K Twins vs. Jerry Purpdrank &amp; Joey Joy",
+      "channel": "Misfits Boxing",
+      "published": "2026-12-21T03:57:00Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/o4MInNzkWSs/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=o4MInNzkWSs"
+    },
+    {
+      "title": "FULL FIGHT | Chase DeMoor vs. Andrei Arlovski",
+      "channel": "Misfits Boxing",
+      "published": "2026-12-21T02:18:55Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/L403St9pnK4/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=L403St9pnK4"
+    },
+    {
       "title": "Deen The Great and Adrien Broner are fighting in 2027 \ud83d\udc40 #misfitsboxing",
       "channel": "Misfits Boxing",
       "published": "2026-12-19T05:54:08Z",
@@ -304,22 +312,6 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/nX-gAyOu_-4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=nX-gAyOu_-4"
-    },
-    {
-      "title": "Andrei Arlovski dropped Chase DeMoor \ud83d\udca5 #misfitsboxing",
-      "channel": "Misfits Boxing",
-      "published": "2026-12-19T05:47:04Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/BkRDZJfNAIY/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=BkRDZJfNAIY"
-    },
-    {
-      "title": "Tag team result \ud83c\udfc6 #misfitsboxing #80ktwins",
-      "channel": "Misfits Boxing",
-      "published": "2026-12-19T05:44:51Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/VgWhFu7xZ2k/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=VgWhFu7xZ2k"
     }
   ]
 }
