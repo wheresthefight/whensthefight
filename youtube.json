@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-22T13:01:37.713503+00:00",
+  "updated": "2026-12-22T18:57:28.621140+00:00",
   "videos": [
+    {
+      "title": "Power meets PRECISION \ud83c\udfaf Johan Ghazali and Nguyen Tran Duy Nhat put on a Muay Thai thriller!",
+      "channel": "ONE Championship",
+      "published": "2026-12-22T15:00:16Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/OQCGC92M_wg/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=OQCGC92M_wg"
+    },
     {
       "title": "Future stars \ud83e\udd29 Sandro Bosi went 3-0 against Jaradchai at ONE Friday Fights 183! \ud83c\uddeb\ud83c\uddf7",
       "channel": "ONE Championship",
@@ -34,12 +42,12 @@
       "url": "https://www.youtube.com/watch?v=IdPi_hGeoOE"
     },
     {
-      "title": "Enter the MONKEY GOD \ud83d\udc12 Jarred Brooks delivered a dominant ONE debut against Lito Adiwang!",
-      "channel": "ONE Championship",
-      "published": "2026-12-22T03:00:10Z",
+      "title": "Joe Rogan\u2019s reaction to this insane knockout #ufcshorts",
+      "channel": "UFC",
+      "published": "2026-12-22T17:00:14Z",
       "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/PLdGCu_fYeI/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=PLdGCu_fYeI"
+      "thumbnail": "https://i.ytimg.com/vi/I8Qin88I2wk/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=I8Qin88I2wk"
     },
     {
       "title": "the punch heard around the world #ufcshorts",
@@ -58,7 +66,7 @@
       "url": "https://www.youtube.com/watch?v=0LqXuAWyeVE"
     },
     {
-      "title": "BIGGET UPSET EVER #ufcshorts",
+      "title": "BIGGEST UPSET EVER #ufcshorts",
       "channel": "UFC",
       "published": "2026-12-20T16:00:34Z",
       "status": "none",
@@ -74,20 +82,28 @@
       "url": "https://www.youtube.com/watch?v=cfXT4By8zzw"
     },
     {
-      "title": "all the homies love Paddy Pimblett #ufcshorts",
-      "channel": "UFC",
-      "published": "2026-12-19T16:00:36Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/PNlX8HpCEIA/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=PNlX8HpCEIA"
-    },
-    {
       "title": "EVERY MAIN EVENT FIGHT from 2026 \ud83d\udea8",
       "channel": "UFC",
       "published": "2026-12-03T17:46:34Z",
       "status": "live",
       "thumbnail": "https://i.ytimg.com/vi/BfoP7kT7SR0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BfoP7kT7SR0"
+    },
+    {
+      "title": "\ud83d\udd34 O&#39;Malley vs Vera 2 | UFC 299 | FULL EVENT",
+      "channel": "UFC",
+      "published": "2026-12-03T17:44:22Z",
+      "status": "upcoming",
+      "thumbnail": "https://i.ytimg.com/vi/V1jfrHqP6LI/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=V1jfrHqP6LI"
+    },
+    {
+      "title": "24 HOUR HOLIDAY LIVE STREAM \u2744\ufe0f",
+      "channel": "UFC",
+      "published": "2026-11-05T19:10:39Z",
+      "status": "upcoming",
+      "thumbnail": "https://i.ytimg.com/vi/VMDnNj-j6hY/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=VMDnNj-j6hY"
     },
     {
       "title": "Jarrell Big Baby Miller Gets Up Off Deck To KO Tony Yoka | Matchroom Boxing",
@@ -269,7 +285,7 @@
       "title": "\ud83d\udd25 WATCH LIVE: JAKE PAUL VS C\u00c9DRIC DOUMB\u00c9 | FINAL PRESS CONFERENCE FROM DUBAI! \ud83d\udd25",
       "channel": "PFL MMA",
       "published": "2026-12-14T18:22:59Z",
-      "status": "upcoming",
+      "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/qIKGFF1oh4I/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qIKGFF1oh4I"
     },
