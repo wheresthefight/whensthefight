@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-23T13:02:04.588864+00:00",
+  "updated": "2026-12-23T18:56:43.118786+00:00",
   "videos": [
+    {
+      "title": "All gas, no brakes \ud83d\ude2c Suriyanlek and Pompet delivered an absolute Muay Thai barnburner!",
+      "channel": "ONE Championship",
+      "published": "2026-12-23T15:00:33Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/CZlPojKKPts/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=CZlPojKKPts"
+    },
     {
       "title": "Styles COLLIDE \ud83d\udc4a Stamp Fairtex and Ritu Phogat brought the heat in this epic showdown!",
       "channel": "ONE Championship",
@@ -32,14 +40,6 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/89xes0b-IfY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=89xes0b-IfY"
-    },
-    {
-      "title": "Plot twist \ud83e\udd2f Ratchasiesan turned the tables on John Lineker in spectacular fashion!",
-      "channel": "ONE Championship",
-      "published": "2026-12-23T03:00:34Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/EhaT791H7y8/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=EhaT791H7y8"
     },
     {
       "title": "Joe Rogan\u2019s reaction to this insane knockout #ufcshorts",
@@ -146,14 +146,6 @@
       "url": "https://www.youtube.com/watch?v=2eYSTGztV2M"
     },
     {
-      "title": "Big Bang \u203c\ufe0f Heavyweight Zhilei Zhang looking sharp in the gym \ud83d\udca5 #Boxing",
-      "channel": "Frank Warren's Queensberry Promotions",
-      "published": "2026-12-23T09:57:45Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/79KXx7PkOok/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=79KXx7PkOok"
-    },
-    {
       "title": "Christmas festivities from the Gypsy King, two years ago today \ud83d\ude4c",
       "channel": "Frank Warren's Queensberry Promotions",
       "published": "2026-12-21T14:14:15Z",
@@ -184,6 +176,14 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/H-9H7sf78rg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=H-9H7sf78rg"
+    },
+    {
+      "title": "WHAT A FIGHT \ud83e\udd2f Anto Cacace vs Nick Ball FIGHT HIGHLIGHTS",
+      "channel": "Frank Warren's Queensberry Promotions",
+      "published": "2026-12-19T23:44:39Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/JiWRbIVyv-I/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=JiWRbIVyv-I"
     },
     {
       "title": "BRYAN DURAN vs KASIM RUFFIN! \ud83d\udc4a\ud83d\udd25 DURAN BOUNCES BACK AHEAD OF KAI STEWART REMATCH!",
@@ -226,6 +226,14 @@
       "url": "https://www.youtube.com/watch?v=qNwf0I2eFQo"
     },
     {
+      "title": "WATCH LIVE: JAKE PAUL VS C\u00c9DRIC DOUMB\u00c9 | CEREMONIAL WEIGH-INS FROM DUBAI!",
+      "channel": "PFL MMA",
+      "published": "2026-12-14T18:25:03Z",
+      "status": "upcoming",
+      "thumbnail": "https://i.ytimg.com/vi/qhrOUzhDgyA/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=qhrOUzhDgyA"
+    },
+    {
       "title": "\ud83d\udd25 WATCH LIVE: JAKE PAUL VS C\u00c9DRIC DOUMB\u00c9 | FINAL PRESS CONFERENCE FROM DUBAI! \ud83d\udd25",
       "channel": "PFL MMA",
       "published": "2026-12-23T03:39:04Z",
@@ -258,28 +266,12 @@
       "url": "https://www.youtube.com/watch?v=FUxJmIoRXUo"
     },
     {
-      "title": "TWO KOs IN UNDER 16 SECONDS! | 100 Knockouts in PFL",
-      "channel": "PFL MMA",
-      "published": "2026-12-19T23:45:03Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/dHIHMZOpdMY/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=dHIHMZOpdMY"
-    },
-    {
       "title": "Jake Paul vs C\u00e9dric Doumb\u00e9 Prelims LIVE",
       "channel": "PFL MMA",
       "published": "2026-12-17T00:32:11Z",
       "status": "upcoming",
       "thumbnail": "https://i.ytimg.com/vi/bYyvs3hg42Y/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=bYyvs3hg42Y"
-    },
-    {
-      "title": "WATCH LIVE: JAKE PAUL VS C\u00c9DRIC DOUMB\u00c9 | CEREMONIAL WEIGH-INS FROM DUBAI!",
-      "channel": "PFL MMA",
-      "published": "2026-12-14T18:25:03Z",
-      "status": "upcoming",
-      "thumbnail": "https://i.ytimg.com/vi/qhrOUzhDgyA/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=qhrOUzhDgyA"
     },
     {
       "title": "INSIDE Angry Ginge v Gymskin: Episode 1 | Launch Press Conference",
