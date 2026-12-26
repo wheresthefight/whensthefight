@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-25T18:51:27.042235+00:00",
+  "updated": "2026-12-26T01:04:43.222963+00:00",
   "videos": [
+    {
+      "title": "Working the ROPES \ud83d\ude0f",
+      "channel": "ONE Championship",
+      "published": "2026-12-26T01:00:30Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/iYwo5VRnGsg/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=iYwo5VRnGsg"
+    },
+    {
+      "title": "Big Brain Moves \ud83e\udde0 Demetrious Johnson showcased his elite fight IQ against Adriano Moraes!",
+      "channel": "ONE Championship",
+      "published": "2026-12-25T23:00:06Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/lJ-eiew5hwk/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=lJ-eiew5hwk"
+    },
+    {
+      "title": "Tit for TAT \ud83e\udd37\u200d\u2642\ufe0f",
+      "channel": "ONE Championship",
+      "published": "2026-12-25T20:00:35Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/dSMrjaCe00Q/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=dSMrjaCe00Q"
+    },
     {
       "title": "Script FLIPPED \ud83e\udd2f Suriyanlek and Tomyamkoong delivered an ending for the ages!",
       "channel": "ONE Championship",
@@ -16,30 +40,6 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/Sn8f8_B-f1s/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Sn8f8_B-f1s"
-    },
-    {
-      "title": "ONE SAMURAI 1: Rodtang vs. Takeru II | Full Fights Replay \u23ee",
-      "channel": "ONE Championship",
-      "published": "2026-12-25T11:00:07Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/QSP1UKKlXRM/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=QSP1UKKlXRM"
-    },
-    {
-      "title": "The future is BRIGHT \u2b50 Shimon and Ramadan Ondash showcased the next generation of Muay Thai!",
-      "channel": "ONE Championship",
-      "published": "2026-12-25T11:00:15Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/VWYeBGT5KwQ/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=VWYeBGT5KwQ"
-    },
-    {
-      "title": "A Christmas gift \ud83c\udf81 Rodtang vs. Nong-O with NO commentary, just thunderous strikes and crowd roars!",
-      "channel": "ONE Championship",
-      "published": "2026-12-25T10:00:31Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/YR8EGIe3Qvo/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=YR8EGIe3Qvo"
     },
     {
       "title": "man what did Dan Ige do? \ud83d\ude02 #ufcshorts",
@@ -114,28 +114,28 @@
       "url": "https://www.youtube.com/watch?v=ijfwowUpc0c"
     },
     {
-      "title": "Jarrell Miller &amp; Tony Yoka Embrace After 4 Round Heavyweight Thriller",
+      "title": "LIVE Prelim Fight: Divine Omojor Vs Ignatius Onyango | Miller Vs Yoka Undercard | Matchroom Boxing",
       "channel": "Matchroom Boxing",
-      "published": "2026-12-21T00:36:47Z",
+      "published": "2026-12-20T17:33:38Z",
       "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/P-SHqCOb_7g/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=P-SHqCOb_7g"
+      "thumbnail": "https://i.ytimg.com/vi/HKIUX0ASpOw/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=HKIUX0ASpOw"
     },
     {
-      "title": "Jarrell Miller climbs off canvas to knockout Tony Yoka \ud83d\udca5 #boxing #shorts #knockout",
+      "title": "Cruiserweight Puncher Divine Omojor KO&#39;s Ignatius Onyango In A Minute | Matchroom Boxing",
       "channel": "Matchroom Boxing",
-      "published": "2026-12-20T22:52:02Z",
+      "published": "2026-12-20T17:29:42Z",
       "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/TvycnbxstaY/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=TvycnbxstaY"
+      "thumbnail": "https://i.ytimg.com/vi/-PmwQX9DL20/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-PmwQX9DL20"
     },
     {
-      "title": "Odel Kamara Moves 3-0 In Accra \ud83d\udd25",
+      "title": "Micd Up Madness \ud83d\ude24 Derek Chisora Assists Miller Vs Yoka Face Off Fracas",
       "channel": "Matchroom Boxing",
-      "published": "2026-12-20T19:30:13Z",
+      "published": "2026-12-19T21:38:07Z",
       "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/oITguzYb9Yo/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=oITguzYb9Yo"
+      "thumbnail": "https://i.ytimg.com/vi/M-QdCgvvI3Y/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=M-QdCgvvI3Y"
     },
     {
       "title": "How did Joseph Parker do? \ud83d\ude05",
@@ -178,12 +178,20 @@
       "url": "https://www.youtube.com/watch?v=XB5bTxcwk5o"
     },
     {
-      "title": "BRYAN DURAN vs KASIM RUFFIN! \ud83d\udc4a\ud83d\udd25 DURAN BOUNCES BACK AHEAD OF KAI STEWART REMATCH!",
+      "title": "ONE OF THE MOST MEMORABLE FINISHES FROM BKFC\u2019S EARLY DAYS! \ud83e\udd2f\ud83d\udca5",
       "channel": "Bare Knuckle Fighting Championship",
-      "published": "2026-12-14T01:50:50Z",
+      "published": "2026-12-26T00:58:43Z",
       "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/LPPyIWO98as/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=LPPyIWO98as"
+      "thumbnail": "https://i.ytimg.com/vi/KjA3eqFbqfY/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=KjA3eqFbqfY"
+    },
+    {
+      "title": "EDDIE ALVAREZ vs CHAD MENDES! \u2694\ufe0f\ud83d\udd25 Both hit the canvas TWICE in a 5-round thriller at BKFC 41!",
+      "channel": "Bare Knuckle Fighting Championship",
+      "published": "2026-12-25T19:55:33Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/SCnojWRiowA/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=SCnojWRiowA"
     },
     {
       "title": "ONE OF BKFC&#39;S FASTEST KOs! \ud83e\udd2f\ud83d\udca5 DALVIN BLAIR ENDS IT WITH HIS FIRST RIGHT HAND! \ud83d\udc4a",
@@ -192,14 +200,6 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/mWEJ7m5Inhs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=mWEJ7m5Inhs"
-    },
-    {
-      "title": "POLISH POWER! \ud83d\udca5\ud83d\udd25 PAWEL WERSZYNIN DELIVERS A BRUTAL KO IN HIS BKFC DEBUT! \ud83d\udc4a",
-      "channel": "Bare Knuckle Fighting Championship",
-      "published": "2026-12-13T18:45:58Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/ybP0rTHmuf8/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=ybP0rTHmuf8"
     },
     {
       "title": "EL ZAMBO&#39;S ROAD TO GOLD! \ud83d\udc4a\ud83d\udca5 LEONARDO PERDOMO vs BIG BEN ROTHWELL at KM7! \ud83c\udfc6",
@@ -216,6 +216,14 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/qNwf0I2eFQo/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qNwf0I2eFQo"
+    },
+    {
+      "title": "12 DAYS OF FIGHTMAS! \ud83c\udf84\ud83e\udd4a | PFL Christmas Compilation",
+      "channel": "PFL MMA",
+      "published": "2026-12-25T20:00:22Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/xU7LOhw_-C8/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=xU7LOhw_-C8"
     },
     {
       "title": "Jake Paul vs C\u00e9dric Doumb\u00e9 Prelims LIVE",
@@ -248,14 +256,6 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/-e2CsrNn3oY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-e2CsrNn3oY"
-    },
-    {
-      "title": "A VERY VIOLENT CHRISTMAS! \ud83c\udf84 | PFL&#39;s Most Brutal Moments of 2026 | Compilation",
-      "channel": "PFL MMA",
-      "published": "2026-12-20T20:00:16Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/FUxJmIoRXUo/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=FUxJmIoRXUo"
     },
     {
       "title": "INSIDE Angry Ginge v Gymskin: Episode 1 | Launch Press Conference",
