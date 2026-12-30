@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-30T12:59:39.606571+00:00",
+  "updated": "2026-12-30T18:56:01.347417+00:00",
   "videos": [
+    {
+      "title": "Where it all began \ud83d\udd25 Superlek and Nabil Anane delivered fireworks in their first encounter!",
+      "channel": "ONE Championship",
+      "published": "2026-12-30T15:00:35Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/vkjVXuRbJCU/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=vkjVXuRbJCU"
+    },
     {
       "title": "They Were Only 22! \ud83e\udd2f Rodtang vs. Haggerty | BOTH Full Fights",
       "channel": "ONE Championship",
@@ -32,14 +40,6 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/BcMB_vmEuOA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BcMB_vmEuOA"
-    },
-    {
-      "title": "From The Archives \ud83c\udf9e\ufe0f Lito Adiwang and Pongsiri Mitsatit&#39;s clash came to a jaw-dropping end! \ud83d\ude31",
-      "channel": "ONE Championship",
-      "published": "2026-12-30T03:00:14Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/gs4FJRppE7c/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=gs4FJRppE7c"
     },
     {
       "title": "BEST UFC FIGHTS FROM 2026",
@@ -235,7 +235,7 @@
     },
     {
       "title": "Jake Paul vs C\u00e9dric Doumb\u00e9 Prelims LIVE",
-      "channel": "PFL MMA",
+      "channel": "MVP MMA",
       "published": "2026-12-24T19:14:43Z",
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/bYyvs3hg42Y/mqdefault.jpg",
@@ -256,6 +256,22 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/qIKGFF1oh4I/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qIKGFF1oh4I"
+    },
+    {
+      "title": "Angry Ginge vs Gymskin | Face Off | Misfits Boxing",
+      "channel": "Misfits Boxing",
+      "published": "2026-12-30T18:00:07Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/IqaTbaiEjpE/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=IqaTbaiEjpE"
+    },
+    {
+      "title": "30 December 2026",
+      "channel": "Misfits Boxing",
+      "published": "2026-12-30T13:59:13Z",
+      "status": "none",
+      "thumbnail": "https://i.ytimg.com/vi/vKCbU5pR4sg/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=vKCbU5pR4sg"
     },
     {
       "title": "All of your 2026 Fight of the Year Nominees \ud83c\udfc6#misfitsboxing",
@@ -280,22 +296,6 @@
       "status": "none",
       "thumbnail": "https://i.ytimg.com/vi/0l1JOA-ba-M/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=0l1JOA-ba-M"
-    },
-    {
-      "title": "Knockout of the Year Contender 3 \u27a1\ufe0f Louis Russell vs Dawson Myles Barrett \ud83d\udca5 #misfitsboxing",
-      "channel": "Misfits Boxing",
-      "published": "2026-12-29T16:15:56Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/GCK82LrU-u0/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=GCK82LrU-u0"
-    },
-    {
-      "title": "Knockout of the Year Contender 2 \u27a1\ufe0f Tony Ferguson vs Mahmoud Sebie \ud83d\udca5 #misfitsboxing",
-      "channel": "Misfits Boxing",
-      "published": "2026-12-29T16:11:52Z",
-      "status": "none",
-      "thumbnail": "https://i.ytimg.com/vi/1E5qcDIMn8Q/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=1E5qcDIMn8Q"
     }
   ]
 }
